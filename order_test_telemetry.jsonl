@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-07T06:44:06.205+00:00", "service": "order-service", "status": 200, "message": "Test order accepted."}
+{"timestamp": "2026-12-07T07:04:35.378+00:00", "service": "order-service", "status": 500, "message": "Application configuration error: ORDER_RULES_REGION environment variable is unset."}
+{"timestamp": "2026-12-07T07:05:21.974+00:00", "service": "order-service", "status": 500, "message": "Application configuration error: ORDER_RULES_REGION environment variable is unset."}
+{"timestamp": "2026-12-07T07:06:35.110+00:00", "service": "order-service", "status": 200, "message": "Test order accepted."}
+{"timestamp": "2026-12-07T08:42:57.843+00:00", "service": "order-service", "status": 200, "message": "Test order accepted."}
+{"timestamp": "2026-12-07T08:43:04.371+00:00", "service": "order-service", "status": 500, "message": "Application configuration error: ORDER_RULES_REGION environment variable is unset."}
+{"timestamp": "2026-12-07T08:52:34.696+00:00", "service": "order-service", "status": 200, "message": "Test order accepted."}
+{"timestamp": "2026-12-07T09:03:21.625+00:00", "service": "order-service", "status": 200, "message": "Test order accepted."}
+{"timestamp": "2026-12-07T09:06:29.996+00:00", "service": "order-service", "status": 500, "message": "Application configuration error: ORDER_RULES_REGION environment variable is unset."}
